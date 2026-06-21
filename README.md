@@ -23,3 +23,4 @@ Founding engineer at **MNT-Halan** (Egypt's first fintech unicorn). I joined pre
 - Email: mkmbhs@gmail.com
 - LinkedIn: [mohamed-kamal-eldin](https://www.linkedin.com/in/mohamed-kamal-eldin-03903649/)
 - Based in Abu Dhabi, UAE. Open to senior backend and engineering-leadership roles, relocation-ready (EU Blue Card / Highly Skilled Migrant eligible).
+
