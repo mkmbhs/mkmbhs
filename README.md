@@ -12,7 +12,12 @@ Founding engineer at **MNT-Halan** (Egypt's first fintech unicorn). I joined pre
 
 ### Tech
 
-`Go` · `PostgreSQL` · `Apache Kafka` · `gRPC` · `REST` · `AWS` · `Kubernetes` · `Docker`
+- **Languages:** Go, Node.js, TypeScript, JavaScript, Python, Java
+- **Backend and APIs:** Microservices, gRPC, REST, GraphQL, WebSockets, WebHooks, event-driven architecture, CQRS, event sourcing
+- **Messaging and streaming:** Apache Kafka, RabbitMQ, Amazon SNS, Amazon SQS
+- **Databases:** PostgreSQL, MySQL, Redis, MongoDB, Cassandra, DynamoDB
+- **Cloud and DevOps:** AWS, Kubernetes, Docker, CI/CD, Terraform
+- **Observability:** Prometheus, Grafana, CloudWatch, OpenTelemetry
 
 ### Featured project
 
@@ -23,4 +28,3 @@ Founding engineer at **MNT-Halan** (Egypt's first fintech unicorn). I joined pre
 - Email: mkmbhs@gmail.com
 - LinkedIn: [mohamed-kamal-eldin](https://www.linkedin.com/in/mohamed-kamal-eldin-03903649/)
 - Based in Abu Dhabi, UAE. Open to senior backend and engineering-leadership roles, relocation-ready (EU Blue Card / Highly Skilled Migrant eligible).
-
