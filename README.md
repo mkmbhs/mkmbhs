@@ -23,8 +23,16 @@ Founding engineer at **MNT-Halan** (Egypt's first fintech unicorn). I joined pre
 
 **[ledger](https://github.com/mkmbhs/ledger):** a double-entry payments ledger in Go. Idempotent transfers (safe retries), authorization holds (authorize, capture, void, expire), a transactional outbox to Kafka, REST and gRPC APIs, Prometheus metrics, and a one-command Docker stack. Race and fuzz tested. It is the money-movement muscle behind wallets, card auth, and settlement, written small enough to read in one sitting.
 
+### Writing
+
+I write about payments engineering, AI agents, and backend craft at **[mkmbhs.com](https://mkmbhs.com)**.
+
+- [The next customer is an agent](https://mkmbhs.com/writing/next-customer-is-an-agent/) — DoorDash shipped a CLI for AI agents to order food. Why the default interface for commerce is moving from apps to agents, and the trust rails that decide whether it works.
+- [Your idempotency keys won't save you from a re-planning agent](https://mkmbhs.com/writing/idempotency-replanning-agents/) — why the request-level idempotency in the ledger above breaks when the client is a planning loop, read against the current ACP, AP2, and card-network specs.
+
 ### Reach me
 
+- Website: [mkmbhs.com](https://mkmbhs.com)
 - Email: mkmbhs@gmail.com
 - LinkedIn: [mohamed-kamal-eldin](https://www.linkedin.com/in/mohamed-kamal-eldin-03903649/)
 - Based in Abu Dhabi, UAE. Open to senior backend and engineering-leadership roles, relocation-ready (EU Blue Card / Highly Skilled Migrant eligible).
